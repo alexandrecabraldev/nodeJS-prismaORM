@@ -1,0 +1,21 @@
+{
+  "name": "trabalhonodejs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch src/app.js",
+    "prisma:migrate": "npx prisma migrate dev --schema=src/models/prisma/schema.prisma",
+    "prisma:generate": "npx prisma generate --schema=src/models/prisma/schema.prisma",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@prisma/client": "^6.16.2",
+    "express": "^5.1.0",
+    "prisma": "^6.16.2"
+  }
+}
